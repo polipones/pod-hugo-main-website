@@ -2,11 +2,16 @@
 # Will be displayed at top of the page as main heading
 title: Study rooms
 # Has to be in format <parent-site/current-site>, e.g. services/network (notice missing slash at the beginning)
-url: useful-rooms/study-rooms
+url: benefits/study-rooms
 # https://en.wikipedia.org/wiki/Clean_URL#Slug
 slug: study-rooms
 # Defines sorting of pages in parent list
 weight: 4
+
+hideSummary: true
+
+# Id of assigned category used in Membership benefits navigation hub
+serviceGroup: activities
 ---
 
 Study rooms can be found in rooms:

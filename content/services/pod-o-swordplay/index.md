@@ -2,13 +2,17 @@
 # Will be displayed at top of the page as main heading
 title: Pod-O-Šerm
 # Has to be in format <parent-site/current-site>, e.g. services/network (notice missing slash at the beginning)
-url: volnocasove-aktivity/pod-o-serm
+url: vyhody/pod-o-serm
 # https://en.wikipedia.org/wiki/Clean_URL#Slug
 slug: pod-o-serm
 # Defines sorting of pages in parent list
-weight: 10
+weight: 1
 
 showtoc: true
+hideSummary: true
+
+# Id of assigned category used in Membership benefits navigation hub
+serviceGroup: projects
 ---
 
 Ahoj,
@@ -18,3 +22,5 @@ na kolejích máme od roku 2020 šermířskou skupinu. Zaměřujeme se převáž
 Můžeš s námi vyrazit na velké bitvy, jako jsou Pán prstenů, Helmáč nebo Bitva pod Horou, ale jezdíme i na menší akce. Plánujeme také víkendová soustředění a účastníme se akcí kolejního klubu Pod-O-Lee.
 
 Pokud se k nám chceš přidat nebo si šerm jen vyzkoušet, připoj se na náš [Discord server](https://discord.gg/8VjdUW2s3T). Domlouváme tam pravidelné tréninky, akce i společnou dopravu.
+
+{{<figure src="images/services/pod-o-serm/serm_intro.jpg" alt="Pod-O-Serm" imgop="rt_fit">}}

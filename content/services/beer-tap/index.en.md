@@ -2,12 +2,17 @@
 # Will be displayed at top of the page as main heading
 title: Beer Tap
 # Has to be in format <parent-site/current-site>, e.g. services/network (notice missing slash at the beginning)
-url: freetime-activities/beer-tap
+url: benefits/beer-tap
 # https://en.wikipedia.org/wiki/Clean_URL#Slug
 slug: beer-tap
 # Defines sorting of pages in parent list
-weight: 7
+weight: 2
 # HideThisTranslation: true # Uncomment this if you don't want to link this translation of page in translations
+
+hideSummary: true
+
+# Id of assigned category used in Membership benefits navigation hub
+serviceGroup: borrow
 ---
 
 Administrators: [Contacts]({{< ref "/contacts/index.en.md#dormitory-group" >}})

@@ -2,13 +2,17 @@
 # Will be displayed at top of the page as main heading
 title: Grill
 # Has to be in format <parent-site/current-site>, e.g. services/network (notice missing slash at the beginning)
-url: freetime-activities/grill
+url: benefits/grill
 # https://en.wikipedia.org/wiki/Clean_URL#Slug
 slug: grill
 # Defines sorting of pages in parent list
-weight: 6
+weight: 1
 
 # HideThisTranslation: true # Uncomment this if you don't want to link this translation of page in translations
+hideSummary: true
+
+# Id of assigned category used in Membership benefits navigation hub
+serviceGroup: borrow
 ---
 
 Managers: [Contacts]({{< ref "/contacts/index.en.md#dormitory-group" >}})

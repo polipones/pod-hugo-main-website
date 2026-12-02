@@ -6,9 +6,13 @@ url: vyhody/pod-o-gym
 aliases:
     - /sluzby/pod-o-gym
 slug: pod-o-gym
-weight: 3
+weight: 2
 
 tocopen: true
+hideSummary: true
+
+# Id of assigned category used in Membership benefits navigation hub
+serviceGroup: priviledge
 ---
 
 {{<rawhtml>}}

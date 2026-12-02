@@ -6,9 +6,13 @@ url: vyhody/hudebna
 aliases:
     - /sluzby/hudebna
 slug: hudebna
-weight: 4
+weight: 3
 
 tocopen: true
+hideSummary: true
+
+# Id of assigned category used in Membership benefits navigation hub
+serviceGroup: priviledge
 ---
 
 Pro muzikanty a hudební skupiny máme vybavenou a odhlučněnou místnost ke zkoušení i hudební produkci. Přijď si zahrát, zazpívat nebo odpočinout od školy či práce.

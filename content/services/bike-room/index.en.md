@@ -2,13 +2,17 @@
 # Will be displayed at top of the page as main heading
 title: Bike room
 # Has to be in format <parent-site/current-site>, e.g. services/network (notice missing slash at the beginning)
-url: useful-rooms/bike-room
+url: benefits/bike-room
 # https://en.wikipedia.org/wiki/Clean_URL#Slug
 slug: bike-room
 # Defines sorting of pages in parent list
-weight: 2
+weight: 6
 
 showtoc: false
+hideSummary: true
+
+# Id of assigned category used in Membership benefits navigation hub
+serviceGroup: rooms
 ---
 
 Contact details for the current manager are available on the [Contacts page]({{< ref "/contacts/index.en.md#bike-room" >}}).

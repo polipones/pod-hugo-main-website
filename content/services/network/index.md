@@ -6,9 +6,13 @@ url: vyhody/sit
 aliases:
   - /sluzby/sit
 slug: sit
-weight: 2
+weight: 1
 
 tocopen: true
+hideSummary: true
+
+# Id of assigned category used in Membership benefits navigation hub
+serviceGroup: priviledge
 ---
 
 ## Jak se připojit k internetu

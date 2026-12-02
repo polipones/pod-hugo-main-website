@@ -4,9 +4,13 @@ title: Music Room
 # Has to be in format <parent-site/current-site>, e.g. services/network (notice missing slash at the beginning)
 url: benefits/music-room
 slug: music-room
-weight: 4
+weight: 3
 
 tocopen: true
+hideSummary: true
+
+# Id of assigned category used in Membership benefits navigation hub
+serviceGroup: priviledge
 ---
 
 A fully equipped, soundproofed music room is available to musicians and bands for rehearsals and music production. Come and play, sing, or simply take a break from school or work.

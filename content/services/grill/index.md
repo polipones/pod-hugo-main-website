@@ -2,16 +2,19 @@
 # Will be displayed at top of the page as main heading
 title: Gril
 # Has to be in format <parent-site/current-site>, e.g. services/network (notice missing slash at the beginning)
-url: volnocasove-aktivity/gril
+url: vyhody/gril
 # https://en.wikipedia.org/wiki/Clean_URL#Slug
 slug: gril
 # Defines sorting of pages in parent list
-weight: 6
+weight: 1
+
+hideSummary: true
 
 aliases:
-  - /volnocasove-aktivity/grilovani-a-pipa
+  - /vyhody/grilovani-a-pipa
 
-serviceGroup: projects
+# Id of assigned category used in Membership benefits navigation hub
+serviceGroup: borrow
 ---
 
 Správci: [Kontakty]({{< ref "/contacts/index.md#kolejní-skupinka" >}})

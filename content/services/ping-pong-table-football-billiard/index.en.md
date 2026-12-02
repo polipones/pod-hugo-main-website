@@ -2,11 +2,16 @@
 # Will be displayed at top of the page as main heading
 title: Table tennis, table football and billiards
 # Has to be in format <parent-site/current-site>, e.g. services/network (notice missing slash at the beginning)
-url: freetime-activities/ping-pong-table-football-billiard
+url: benefits/ping-pong-table-football-billiard
 # https://en.wikipedia.org/wiki/Clean_URL#Slug
 slug: ping-pong-table-football-billiard
 # Defines sorting of pages in parent list
-weight: 8
+weight: 2
+
+hideSummary: true
+
+# Id of assigned category used in Membership benefits navigation hub
+serviceGroup: rooms
 ---
 
 This page explains how to reserve rooms for table tennis, table football, darts, and billiards.

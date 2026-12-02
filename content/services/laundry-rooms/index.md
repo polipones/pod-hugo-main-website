@@ -2,13 +2,17 @@
 # Will be displayed at top of the page as main heading
 title: Prádelny a Sušárny
 # Has to be in format <parent-site/current-site>, e.g. services/network (notice missing slash at the beginning)
-url: uzitecne-mistnosti/pradelna
+url: vyhody/pradelna
 # https://en.wikipedia.org/wiki/Clean_URL#Slug
 slug: pradelna
 # Defines sorting of pages in parent list
 weight: 1
 
 showtoc: false
+hideSummary: true
+
+# Id of assigned category used in Membership benefits navigation hub
+serviceGroup: activities
 ---
 
 Prádelny najdeš v suterénu bloků A, B, C a F, v prvním patře bloku E a ve druhém patře bloku D. Termín si rezervuj v rezervačním archu na recepci, kde si na začátku rezervace vyzvedneš také klíč.

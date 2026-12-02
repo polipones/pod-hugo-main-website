@@ -106,31 +106,27 @@ languages:
         - name: Domů
           url: /
           weight: 1
+          params:
+            icon: house
         - name: Platby
           url: /platby
           weight: 2
         - name: Výhody členství
           url: vyhody
           weight: 3
-        - name: Volný čas
-          url: volnocasove-aktivity
-          weight: 4
-        - name: Užitečné místnosti
-          url: uzitecne-mistnosti
-          weight: 5
         - name: Akce
           url: akce
-          weight: 6
+          weight: 4
         - name: Kontakty
           url: kontakty
-          weight: 7
+          weight: 5
       footer:
         - name: Dokumenty
           url: dokumenty
-          weight: 8
+          weight: 7
         - name: Hledat
           url: hledat
-          weight: 9
+          weight: 8
   en:
     label: ":en:"
     languageAltTitle: English
@@ -146,25 +142,19 @@ languages:
         - name: Membership benefits
           url: benefits
           weight: 3
-        - name: Free-time activities
-          url: freetime-activities
-          weight: 4
-        - name: Useful rooms
-          url: useful-rooms
-          weight: 5
         - name: Events
-          weight: 6
+          weight: 4
           url: events
         - name: Contacts
           url: contacts
-          weight: 7
+          weight: 5
       footer:
         - name: Documents
           url: documents
-          weight: 8
+          weight: 7
         - name: Search
           url: search
-          weight: 9
+          weight: 8
   ru:
     label: ":ru:"
     languageAltTitle: русский

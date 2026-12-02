@@ -2,13 +2,17 @@
 # Will be displayed at top of the page as main heading
 title: Kolárna
 # Has to be in format <parent-site/current-site>, e.g. services/network (notice missing slash at the beginning)
-url: uzitecne-mistnosti/kolarna
+url: vyhody/kolarna
 # https://en.wikipedia.org/wiki/Clean_URL#Slug
 slug: kolarna
 # Defines sorting of pages in parent list
-weight: 2
+weight: 6
 
 showtoc: true
+hideSummary: true
+
+# Id of assigned category used in Membership benefits navigation hub
+serviceGroup: rooms
 ---
 
 Kontakt na současného správce najdeš na stránce [Kontakty]({{< ref "/contacts/index.md#kolárna" >}}).

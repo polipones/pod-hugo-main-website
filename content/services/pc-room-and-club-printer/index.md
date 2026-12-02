@@ -6,9 +6,13 @@ url: vyhody/pc-ucebna-a-tiskarna
 aliases:
     - /sluzby/pc-ucebna-a-tiskarna
 slug: pc-ucebna-tiskarna
-weight: 5
+weight: 4
 
 tocopen: true
+hideSummary: true
+
+# Id of assigned category used in Membership benefits navigation hub
+serviceGroup: priviledge
 ---
 Počítačová učebna se nachází v suterénu bloku C. Od hlavního vchodu se vydej doleva, sejdi po schodech a projdi prvními dveřmi vlevo.
 

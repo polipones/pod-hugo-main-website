@@ -2,11 +2,16 @@
 # Will be displayed at top of the page as main heading
 title: Pod-O-Lab
 # Has to be in format <parent-site/current-site>, e.g. services/network (notice missing slash at the beginning)
-url: useful-rooms/pod-o-lab
+url: benefits/pod-o-lab
 # https://en.wikipedia.org/wiki/Clean_URL#Slug
 slug: pod-o-lab
 # Defines sorting of pages in parent list
 weight: 4
+
+hideSummary: true
+
+# Id of assigned category used in Membership benefits navigation hub
+serviceGroup: rooms
 ---
 
 Pod-O-Lab occupies two rooms on the ground floor of block E. The first is primarily a mechanical workshop, while the second is dedicated to electronics and 3D printing.

@@ -33,17 +33,3 @@ HidePublishDate: true
 
 - [Instagram](https://www.instagram.com/pod_o_lee/)
 - [Discord](https://discord.gg/8VjdUW2s3T)
-
-## Календарь событий клуба
-
-Чтобы добавить клубные события в свой календарь, импортируйте [календарь Pod-O-Lee](https://cloud.pod.cvut.cz/remote.php/dav/public-calendars/666q8eA7DaPq6K6e?export).
-
-{{<rawhtml>}}
-<iframe id="pod-events-calendar" loading="lazy" width="100%" allowfullscreen=true src="https://cloud.pod.cvut.cz/index.php/apps/calendar/embed/666q8eA7DaPq6K6e"></iframe>
-{{</rawhtml>}}
-
-## Карта территории
-
-{{<rawhtml>}}
-<iframe loading="lazy" width="100%" height="400px" frameborder="0" allowfullscreen=true src="//umap.openstreetmap.fr/en/map/mapa-arealu-koleji-podoli_580764?scaleControl=false&miniMap=false&scrollWheelZoom=false&zoomControl=true&allowEdit=false&moreControl=true&searchControl=null&tilelayersControl=null&embedControl=null&datalayersControl=true&onLoadPanel=undefined&captionBar=false"></iframe>
-{{</rawhtml>}}

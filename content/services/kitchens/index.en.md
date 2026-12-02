@@ -2,11 +2,16 @@
 # Will be displayed at top of the page as main heading
 title: Kitchens
 # Has to be in format <parent-site/current-site>, e.g. services/network (notice missing slash at the beginning)
-url: useful-rooms/kitchens
+url: benefits/kitchens
 # https://en.wikipedia.org/wiki/Clean_URL#Slug
 slug: kitchens
 # Defines sorting of pages in parent list
 weight: 5
+
+hideSummary: true
+
+# Id of assigned category used in Membership benefits navigation hub
+serviceGroup: activities
 ---
 
 If you live in block C, D, E, or F, you can use the kitchen on each floor. Each kitchen has an oven and a hob.

@@ -2,13 +2,17 @@
 # Will be displayed at top of the page as main heading
 title: Board games club
 # Has to be in format <parent-site/current-site>, e.g. services/network (notice missing slash at the beginning)
-url: freetime-activities/board-games-club
+url: benefits/board-games-club
 # https://en.wikipedia.org/wiki/Clean_URL#Slug
 slug: board-games-club
 # Defines sorting of pages in parent list
-weight: 2
+weight: 5
 
 showtoc: false
+hideSummary: true
+
+# Id of assigned category used in Membership benefits navigation hub
+serviceGroup: rooms
 ---
 Contact details for the room administrator are available on the [Contacts page]({{< ref "/contacts/index.en.md#board-games-room" >}}).
 

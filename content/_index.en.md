@@ -56,17 +56,3 @@ Bring the following to the accommodation office:
 You can also insure valuable belongings against theft. Reception will provide a form on which to list the items. We **strongly recommend** insuring at least your laptop or computer and any other valuable belongings.
 
 If you move in outside the main check-in period, feel free to visit or contact the club members on your block ([Contacts]({{< ref "/contacts" >}})).
-
-## Club events calendar
-
-To add our events to your calendar, import the [Pod-O-Lee events calendar](https://cloud.pod.cvut.cz/remote.php/dav/public-calendars/666q8eA7DaPq6K6e?export).
-
-{{<rawhtml>}}
-<iframe id="pod-events-calendar" loading="lazy" width="100%" allowfullscreen=true src="https://cloud.pod.cvut.cz/index.php/apps/calendar/embed/666q8eA7DaPq6K6e"></iframe>
-{{</rawhtml>}}
-
-## Dormitory area map
-
-{{<rawhtml>}}
-<iframe loading="lazy" width="100%" height="400px" frameborder="0" allowfullscreen src="//umap.openstreetmap.fr/en/map/mapa-arealu-koleji-podoli_580764?scaleControl=false&miniMap=false&scrollWheelZoom=false&zoomControl=true&allowEdit=false&moreControl=true&searchControl=null&tilelayersControl=null&embedControl=null&datalayersControl=true&onLoadPanel=undefined&captionBar=false"></iframe>
-{{</rawhtml>}}

@@ -2,11 +2,16 @@
 # Will be displayed at top of the page as main heading
 title: Studovna
 # Has to be in format <parent-site/current-site>, e.g. services/network (notice missing slash at the beginning)
-url: uzitecne-mistnosti/studovna
+url: vyhody/studovna
 # https://en.wikipedia.org/wiki/Clean_URL#Slug
 slug: studovna
 # Defines sorting of pages in parent list
 weight: 4
+
+hideSummary: true
+
+# Id of assigned category used in Membership benefits navigation hub
+serviceGroup: activities
 ---
 
 Studovny najdeš v místnostech:

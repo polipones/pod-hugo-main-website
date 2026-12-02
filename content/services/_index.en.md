@@ -6,4 +6,21 @@ url: benefits
 slug: benefits
 
 HidePublishDate: true
+
+serviceGroups:
+    - id: priviledge
+      title: ""
+      level: 2
+    - id: rooms
+      title: Club rooms
+      level: 2
+    - id: projects
+      title: Projects
+      level: 2
+    - id: borrow
+      title: Borrows
+      level: 3
+    - id: activities
+      title: Other activities
+      level: 2
 ---

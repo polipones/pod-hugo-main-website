@@ -3,6 +3,8 @@
 url: vyhody
 slug: vyhody
 
+title: Výhody členství
+
 aliases:
     - /sluzby
 
@@ -10,18 +12,18 @@ HidePublishDate: true
 
 serviceGroups:
     - id: priviledge
-    - title: Výhody členství
+      title: ""
+      level: 2
     - id: rooms
       title: Místnosti klubu
+      level: 2
     - id: projects
       title: Projekty
+      level: 2
+    - id: borrow
+      title: Výpůjčky
+      level: 3
     - id: activities
       title: Další aktivity v areálu
+      level: 2
 ---
-# Výhody členství
-
-## Místnosti klubu
-
-## Projekty
-
-### Další aktivity v areálu

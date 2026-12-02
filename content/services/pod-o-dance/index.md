@@ -2,13 +2,17 @@
 # Will be displayed at top of the page as main heading
 title: Pod-O-Dance
 # Has to be in format <parent-site/current-site>, e.g. services/network (notice missing slash at the beginning)
-url: volnocasove-aktivity/pod-o-dance
+url: vyhody/pod-o-dance
 # https://en.wikipedia.org/wiki/Clean_URL#Slug
 slug: pod-o-dance
 # Defines sorting of pages in parent list
-weight: 10
+weight: 2
 
 showtoc: true
+hideSummary: true
+
+# Id of assigned category used in Membership benefits navigation hub
+serviceGroup: projects
 ---
 
 *Tato skupina vznikla proto, abychom se bavili, hýbali, naučili se něco nového a hlavně tančili.*

@@ -2,12 +2,17 @@
 # Will be displayed at top of the page as main heading
 title: Pod-O-Games
 # Has to be in format <parent-site/current-site>, e.g. services/network (notice missing slash at the beginning)
-url: freetime-activities/pod-o-games
+url: benefits/pod-o-games
 # https://en.wikipedia.org/wiki/Clean_URL#Slug
 slug: pod-o-games
 # Defines sorting of pages in parent list
-weight: 4
+weight: 3
 # HideThisTranslation: true # Uncomment this if you don't want to link this translation of page in translations
+
+hideSummary: true
+
+# Id of assigned category used in Membership benefits navigation hub
+serviceGroup: rooms
 ---
 
 Administrators: [Contacts]({{< ref "/contacts/index.en.md#pod-o-games" >}})

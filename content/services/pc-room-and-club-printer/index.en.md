@@ -4,9 +4,13 @@ title: PC room and club printer
 # Has to be in format <parent-site/current-site>, e.g. services/network (notice missing slash at the beginning)
 url: benefits/pc-room-and-club-printer
 slug: pc-room-printer
-weight: 5
+weight: 4
 
 tocopen: true
+hideSummary: true
+
+# Id of assigned category used in Membership benefits navigation hub
+serviceGroup: priviledge
 ---
 The computer room is located in the basement of Block C. From the main entrance, turn left, go down the stairs, and enter through the first door on your left.
 

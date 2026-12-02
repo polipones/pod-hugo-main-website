@@ -2,13 +2,17 @@
 # Will be displayed at top of the page as main heading
 title: Laundry rooms
 # Has to be in format <parent-site/current-site>, e.g. services/network (notice missing slash at the beginning)
-url: useful-rooms/laundry-rooms
+url: benefits/laundry-rooms
 # https://en.wikipedia.org/wiki/Clean_URL#Slug
 slug: laundry-rooms
 # Defines sorting of pages in parent list
 weight: 1
 
 showtoc: false
+hideSummary: true
+
+# Id of assigned category used in Membership benefits navigation hub
+serviceGroup: activities
 ---
 
 Laundry rooms are in the basements of blocks A, B, C, and F, on the first floor of block E, and on the second floor of block D. Reserve a time using the sheet at reception, where you can also collect the key when your reservation begins.

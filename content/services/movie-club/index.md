@@ -2,15 +2,19 @@
 # Will be displayed at top of the page as main heading
 title: Pod-O-Film
 # Has to be in format <parent-site/current-site>, e.g. services/network (notice missing slash at the beginning)
-url: volnocasove-aktivity/pod-o-film
+url: vyhody/pod-o-film
 # https://en.wikipedia.org/wiki/Clean_URL#Slug
 slug: pod-o-film
 # Defines sorting of pages in parent list
-weight: 3
+weight: 4
 aliases:
-    - /volnocasove-aktivity/filmovy-klub
+    - /vyhody/filmovy-klub
 
 showtoc: false
+hideSummary: true
+
+# Id of assigned category used in Membership benefits navigation hub
+# serviceGroup: projects
 ---
 
 Filmový klub přibližuje obyvatelům koleje Podolí rozmanitost filmového světa. Každé úterý promítáme filmy nejrůznějších žánrů, od kultovních sérií, jako je Kmotr, po černobílou klasiku, komedie a westerny. Po každém filmu následuje diskuze o tom, co se komu líbilo a čím je dílo výjimečné.

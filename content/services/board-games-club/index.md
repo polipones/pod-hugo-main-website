@@ -2,13 +2,17 @@
 # Will be displayed at top of the page as main heading
 title: Deskoherna
 # Has to be in format <parent-site/current-site>, e.g. services/network (notice missing slash at the beginning)
-url: volnocasove-aktivity/klub-stolnich-her
+url: vyhody/klub-stolnich-her
 # https://en.wikipedia.org/wiki/Clean_URL#Slug
 slug: klub-stolnich-her
 # Defines sorting of pages in parent list
-weight: 2
+weight: 5
 
 showtoc: true
+hideSummary: true
+
+# Id of assigned category used in Membership benefits navigation hub
+serviceGroup: rooms
 ---
 
 Kontakt na správce je možné najít na stránce [Kontakty]({{< ref "/contacts/index.md#deskoherna" >}}).

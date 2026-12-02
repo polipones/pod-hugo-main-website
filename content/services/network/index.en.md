@@ -4,9 +4,13 @@ title: Network
 # Has to be in format <parent-site/current-site>, e.g. services/network (notice missing slash at the beginning)
 url: benefits/network
 slug: network
-weight: 2
+weight: 1
 
 tocopen: true
+hideSummary: true
+
+# Id of assigned category used in Membership benefits navigation hub
+serviceGroup: priviledge
 ---
 
 ## How to connect to the internet

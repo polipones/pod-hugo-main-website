@@ -4,9 +4,13 @@ title: Pod-O-Gym
 # Has to be in format <parent-site/current-site>, e.g. services/network (notice missing slash at the beginning)
 url: benefits/pod-o-gym
 slug: pod-o-gym
-weight: 3
+weight: 2
 
 tocopen: true
+hideSummary: true
+
+# Id of assigned category used in Membership benefits navigation hub
+serviceGroup: priviledge
 ---
 
 {{<rawhtml>}}

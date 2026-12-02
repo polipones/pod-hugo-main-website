@@ -2,11 +2,16 @@
 # Will be displayed at top of the page as main heading
 title: Ping-pong, Fotbálek, Kulečník
 # Has to be in format <parent-site/current-site>, e.g. services/network (notice missing slash at the beginning)
-url: volnocasove-aktivity/ping-pong-fotbalek-kulecnik
+url: vyhody/ping-pong-fotbalek-kulecnik
 # https://en.wikipedia.org/wiki/Clean_URL#Slug
 slug: ping-pong-fotbalek-kulecnik
 # Defines sorting of pages in parent list
-weight: 8
+weight: 2
+
+hideSummary: true
+
+# Id of assigned category used in Membership benefits navigation hub
+serviceGroup: rooms
 ---
 
 Pokud si chceš zahrát pingpong, fotbálek, šipky nebo kulečník, informace o možnostech vypůjčení místností s potřebným vybavením najdeš na této stránce.

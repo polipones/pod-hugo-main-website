@@ -2,12 +2,16 @@
 # Will be displayed at top of the page as main heading
 title: Pípa
 # Has to be in format <parent-site/current-site>, e.g. services/network (notice missing slash at the beginning)
-url: volnocasove-aktivity/pipa
+url: vyhody/pipa
 # https://en.wikipedia.org/wiki/Clean_URL#Slug
 slug: pipa
 # Defines sorting of pages in parent list
-weight: 7
-serviceGroup: activities
+weight: 2
+
+hideSummary: true
+
+# Id of assigned category used in Membership benefits navigation hub
+serviceGroup: borrow
 ---
 
 Správci: [Kontakty]({{< ref "/contacts/index.md#kolejní-skupinka" >}})
