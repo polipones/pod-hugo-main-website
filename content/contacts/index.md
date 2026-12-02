@@ -5,7 +5,7 @@ title: Kontakty
 url: kontakty
 slug: kontakty
 
-tocopen: true
+tocopen: false
 ---
 
 {{<load_contacts>}}
