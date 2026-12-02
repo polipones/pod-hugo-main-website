@@ -7,6 +7,7 @@ url: volnocasove-aktivity/pipa
 slug: pipa
 # Defines sorting of pages in parent list
 weight: 7
+serviceGroup: activities
 ---
 
 Správci: [Kontakty]({{< ref "/contacts/index.md#kolejní-skupinka" >}})

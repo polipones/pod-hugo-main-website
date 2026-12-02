@@ -74,7 +74,7 @@ Blokové hry jsou série akcí, ve kterých členové klubu soutěží v beer po
 
 Na sportovním dni se můžeš zúčastnit jedné nebo více disciplín. Program začíná běžeckým závodem Podolská 3K: třemi koly kolem areálu kolejí o celkové délce přibližně 2 100 m. Následují turnaje ve fotbalu, volejbalu a podle zájmu také ve streetballu. Den zakončuje orientační běh po okolí kolejí doplněný několika úkoly.
 
-Podrobnosti najdeš na stránce [Pod-O-Day]({{< ref "/freetime-activities/pod-o-day/index.md" >}}).
+Podrobnosti najdeš na stránce [Pod-O-Day]({{< ref "/services/pod-o-day/index.md" >}}).
 
 {{<figure_gallery>}}
     {{<figure src="images/events/pod_o_day_01.jpg" alt="Pod-O-Day photo">}}

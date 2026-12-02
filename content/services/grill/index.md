@@ -10,6 +10,8 @@ weight: 6
 
 aliases:
   - /volnocasove-aktivity/grilovani-a-pipa
+
+serviceGroup: projects
 ---
 
 Správci: [Kontakty]({{< ref "/contacts/index.md#kolejní-skupinka" >}})

@@ -158,7 +158,7 @@ Taneční skupina Pod-O-Dance vznikla pro to, abychom se bavili, hýbali a hlavn
 
 Hodina je koncipovaná jako kondiční/kardio cvičení. Cílem tedy není umět perfektně techniku kroků, ale pořádně se zapotit a rozproudit krev v žilách.
 
-Více informací najdeš na stránce [Pod-O-Dance]({{< ref "/freetime-activities/pod-o-dance/index.md" >}}).
+Více informací najdeš na stránce [Pod-O-Dance]({{< ref "/services/pod-o-dance/index.md" >}}).
 
 {{<rawhtml>}}
 <script>
