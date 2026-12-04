@@ -95,6 +95,8 @@ outputs:
     - HTML
     - JSON # Needed for search
 
+# Icons are paired based on their name used within the imgHostUrl
+# For more info how their pairing works see: layouts/partials/icon.html
 defaultContentLanguage: cs
 languages:
   cs:
