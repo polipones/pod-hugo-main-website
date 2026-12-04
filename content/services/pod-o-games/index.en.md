@@ -13,6 +13,7 @@ hideSummary: true
 
 # Id of assigned category used in Membership benefits navigation hub
 serviceGroup: rooms
+icon: images/icons/konzole.png
 ---
 
 Administrators: [Contacts]({{< ref "/contacts/index.en.md#pod-o-games" >}})

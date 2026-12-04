@@ -12,6 +12,7 @@ hideSummary: true
 
 # Id of assigned category used in Membership benefits navigation hub
 serviceGroup: rooms
+icon: images/icons/ping_pong.png
 ---
 
 Pokud si chceš zahrát pingpong, fotbálek, šipky nebo kulečník, informace o možnostech vypůjčení místností s potřebným vybavením najdeš na této stránce.

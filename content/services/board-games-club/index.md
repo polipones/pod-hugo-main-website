@@ -13,6 +13,7 @@ hideSummary: true
 
 # Id of assigned category used in Membership benefits navigation hub
 serviceGroup: rooms
+icon: images/icons/deskoherna.png
 ---
 
 Kontakt na správce je možné najít na stránce [Kontakty]({{< ref "/contacts/index.md#deskoherna" >}}).

@@ -13,6 +13,7 @@ hideSummary: true
 
 # Id of assigned category used in Membership benefits navigation hub
 serviceGroup: priviledge
+icon: images/icons/hudba.png
 ---
 
 Pro muzikanty a hudební skupiny máme vybavenou a odhlučněnou místnost ke zkoušení i hudební produkci. Přijď si zahrát, zazpívat nebo odpočinout od školy či práce.

@@ -12,6 +12,7 @@ hideSummary: true
 
 # Id of assigned category used in Membership benefits navigation hub
 serviceGroup: rooms
+icon: images/icons/sudovna.png
 ---
 
 Správci: [Kontakty]({{< ref "/contacts/index.md#sudovna" >}})

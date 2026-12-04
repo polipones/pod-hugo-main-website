@@ -12,6 +12,7 @@ hideSummary: true
 
 # Id of assigned category used in Membership benefits navigation hub
 serviceGroup: rooms
+icon: images/icons/lab.png
 ---
 
 Pod-O-Lab tvoří dvě místnosti v přízemí bloku E. První slouží především jako mechanická dílna, ve druhé se můžeš věnovat elektronice a 3D tisku.

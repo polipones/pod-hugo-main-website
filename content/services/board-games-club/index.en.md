@@ -13,6 +13,7 @@ hideSummary: true
 
 # Id of assigned category used in Membership benefits navigation hub
 serviceGroup: rooms
+icon: images/icons/deskoherna.png
 ---
 Contact details for the room administrator are available on the [Contacts page]({{< ref "/contacts/index.en.md#board-games-room" >}}).
 

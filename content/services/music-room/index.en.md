@@ -11,6 +11,7 @@ hideSummary: true
 
 # Id of assigned category used in Membership benefits navigation hub
 serviceGroup: priviledge
+icon: images/icons/hudba.png
 ---
 
 A fully equipped, soundproofed music room is available to musicians and bands for rehearsals and music production. Come and play, sing, or simply take a break from school or work.

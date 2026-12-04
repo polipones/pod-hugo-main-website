@@ -58,6 +58,26 @@
       {{- $isHidden := (.Site.Params.cover.hidden | default .Site.Params.cover.hiddenInList) }}
       {{- partial "cover.html" (dict "cxt" . "IsHome" true "isHidden" $isHidden) }}
 
+
+    {{- with .Params.icon }}
+      <div class="service-icon">
+
+        {{- if or (strings.HasSuffix . ".png") (strings.HasSuffix . ".webp") (strings.HasSuffix . ".jpg") (strings.HasSuffix . ".jpeg") }}
+
+          <img
+            src="{{ site.Params.imgHostUrl }}/{{ . }}"
+            alt=""
+            loading="lazy">
+
+        {{- else }}
+
+          {{- partial "icon.html" . }}
+
+        {{- end }}
+
+      </div>
+    {{- end }}
+
       <div class="text">
 
         <header class="entry-header">

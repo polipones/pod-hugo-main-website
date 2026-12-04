@@ -13,6 +13,7 @@ hideSummary: true
 
 # Id of assigned category used in Membership benefits navigation hub
 serviceGroup: priviledge
+icon: images/icons/pc.png
 ---
 Počítačová učebna se nachází v suterénu bloku C. Od hlavního vchodu se vydej doleva, sejdi po schodech a projdi prvními dveřmi vlevo.
 

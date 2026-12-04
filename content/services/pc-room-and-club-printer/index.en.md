@@ -11,6 +11,7 @@ hideSummary: true
 
 # Id of assigned category used in Membership benefits navigation hub
 serviceGroup: priviledge
+icon: images/icons/pc.png
 ---
 The computer room is located in the basement of Block C. From the main entrance, turn left, go down the stairs, and enter through the first door on your left.
 

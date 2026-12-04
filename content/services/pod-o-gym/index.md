@@ -13,6 +13,7 @@ hideSummary: true
 
 # Id of assigned category used in Membership benefits navigation hub
 serviceGroup: priviledge
+icon: images/icons/gym.png
 ---
 
 {{<rawhtml>}}

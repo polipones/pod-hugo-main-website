@@ -1,0 +1,15 @@
+{{- with . }}
+    {{- $url := printf "%s/images/icons/%s.svg" site.Params.imgHostUrl . }}
+
+    {{- with try (resources.GetRemote $url) }}
+        {{- with .Err }}
+            {{- warnf "Cannot load SVG icon: %s (%s)" $url . }}
+        {{- else with .Value }}
+            <span class="site-icon" aria-hidden="true">
+                {{ .Content | safeHTML }}
+            </span>
+        {{- else }}
+            {{- warnf "SVG icon not found: %s" $url }}
+        {{- end }}
+    {{- end }}
+{{- end }}

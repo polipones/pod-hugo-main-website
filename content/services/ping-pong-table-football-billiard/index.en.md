@@ -12,6 +12,7 @@ hideSummary: true
 
 # Id of assigned category used in Membership benefits navigation hub
 serviceGroup: rooms
+icon: images/icons/ping_pong.png
 ---
 
 This page explains how to reserve rooms for table tennis, table football, darts, and billiards.

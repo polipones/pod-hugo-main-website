@@ -12,6 +12,7 @@ hideSummary: true
 
 # Id of assigned category used in Membership benefits navigation hub
 serviceGroup: rooms
+icon: images/icons/lab.png
 ---
 
 Pod-O-Lab occupies two rooms on the ground floor of block E. The first is primarily a mechanical workshop, while the second is dedicated to electronics and 3D printing.
