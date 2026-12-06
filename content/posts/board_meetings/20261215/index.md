@@ -1,6 +1,6 @@
 ---
 title: Schůze představenstva 15. 12. 2026
-description: "Program schůze představenstva klubu Pod-O-Lee dne 24. 12. 2026."
+description: "Program schůze představenstva klubu Pod-O-Lee dne 15. 12. 2026."
 author: "Web admin"
 tags: ["schůze představenstva"]
 
