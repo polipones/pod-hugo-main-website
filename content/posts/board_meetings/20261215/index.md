@@ -15,7 +15,7 @@ date: 2026-12-06T22:40:53+01:00
 layout: post
 ---
 
-**15. 12. 2026 od 20:00**
+**15. 12. 2026 od 20:00**  
 Zasedací místnost klubu Pod-O-Lee  
 
 Předběžný program:
