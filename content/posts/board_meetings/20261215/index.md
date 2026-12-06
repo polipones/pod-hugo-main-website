@@ -19,7 +19,6 @@ layout: post
 Zasedací místnost klubu Pod-O-Lee  
 
 Předběžný program:
-
 - Schválení programu (vede: Kateřina Pilná)
 - Kolečko (vede: Kateřina Pilná)
 - Schválení zápisu ze schůze Představenstva konané 24.11.2026 (vede: Vojtěch Halamka a Kateřina Pilná)
@@ -28,5 +27,4 @@ Předběžný program:
 - Informace z legislativy (vede: Luboš Jánský a Kateřina Pilná)
 - Permaban ID 10064 - řešení (vede: Kateřina Pilná)
 - Jmenování volební komise a vyhlášení voleb na Předsedu (vede: Kateřina Pilná)
-
 - Různé (vede: Kateřina Pilná)
