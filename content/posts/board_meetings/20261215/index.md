@@ -10,7 +10,7 @@ ShowReadingTime: true
 ShowBreadCrumbs: true
 ShowPostNavLinks: true
 
-date: 2026-12-6T22:40:53+01:00
+date: 2026-12-06T22:40:53+01:00
 
 layout: post
 ---
