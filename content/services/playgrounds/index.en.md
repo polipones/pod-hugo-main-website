@@ -13,6 +13,7 @@ hideSummary: true
 
 # Id of assigned category used in Membership benefits navigation hub
 serviceGroup: activities
+icon: images/icons/hriste.png
 ---
 
 Would you like to play football, volleyball, tennis, or another sport? You can use the sports facilities on the dormitory grounds. See [Sports facilities rental](https://www.suz.cvut.cz/en/commercial-services/lease-sports-facilities) for details.

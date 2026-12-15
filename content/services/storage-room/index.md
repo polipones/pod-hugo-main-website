@@ -13,6 +13,7 @@ hideSummary: true
 
 # Id of assigned category used in Membership benefits navigation hub
 serviceGroup: rooms
+icon: images/icons/sklad.png
 ---
 
 Kufrárna slouží k uložení věcí, například lednice, mikrovlnné trouby nebo menšího nábytku, během letních prázdnin. **Otevírá se vždy na začátku a na konci prázdnin.** Uložení je zdarma pro členy klubu s platným základním členstvím.

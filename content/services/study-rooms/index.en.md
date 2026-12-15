@@ -12,6 +12,7 @@ hideSummary: true
 
 # Id of assigned category used in Membership benefits navigation hub
 serviceGroup: activities
+icon: images/icons/studovna.png
 ---
 
 Study rooms can be found in rooms:

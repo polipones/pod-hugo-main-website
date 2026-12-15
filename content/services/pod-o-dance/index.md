@@ -13,6 +13,7 @@ hideSummary: true
 
 # Id of assigned category used in Membership benefits navigation hub
 serviceGroup: projects
+icon: images/icons/tancovani.png
 ---
 
 *Tato skupina vznikla proto, abychom se bavili, hýbali, naučili se něco nového a hlavně tančili.*

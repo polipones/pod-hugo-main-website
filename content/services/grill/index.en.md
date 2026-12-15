@@ -13,6 +13,7 @@ hideSummary: true
 
 # Id of assigned category used in Membership benefits navigation hub
 serviceGroup: borrow
+icon: images/icons/grill.png
 ---
 
 Managers: [Contacts]({{< ref "/contacts/index.en.md#dormitory-group" >}})

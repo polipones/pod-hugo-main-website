@@ -13,6 +13,7 @@ hideSummary: true
 
 # Id of assigned category used in Membership benefits navigation hub
 serviceGroup: rooms
+icon: images/icons/kolarna.png
 ---
 
 Kontakt na současného správce najdeš na stránce [Kontakty]({{< ref "/contacts/index.md#kolárna" >}}).

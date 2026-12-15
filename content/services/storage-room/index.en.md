@@ -13,6 +13,7 @@ hideSummary: true
 
 # Id of assigned category used in Membership benefits navigation hub
 serviceGroup: rooms
+icon: images/icons/sklad.png
 ---
 
 The storage room is for keeping belongings such as fridges, microwave ovens, and small furniture during the summer break. **It opens at the beginning and end of the summer break.** Storage is free for club members with valid basic membership.

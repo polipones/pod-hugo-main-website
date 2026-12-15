@@ -12,6 +12,7 @@ hideSummary: true
 
 # Id of assigned category used in Membership benefits navigation hub
 serviceGroup: borrow
+icon: images/icons/pipa.png
 ---
 
 Správci: [Kontakty]({{< ref "/contacts/index.md#kolejní-skupinka" >}})

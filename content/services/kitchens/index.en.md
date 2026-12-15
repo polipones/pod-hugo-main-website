@@ -12,6 +12,7 @@ hideSummary: true
 
 # Id of assigned category used in Membership benefits navigation hub
 serviceGroup: activities
+icon: images/icons/kuchynka.png
 ---
 
 If you live in block C, D, E, or F, you can use the kitchen on each floor. Each kitchen has an oven and a hob.

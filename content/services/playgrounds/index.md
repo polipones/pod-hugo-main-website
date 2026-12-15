@@ -13,6 +13,7 @@ hideSummary: true
 
 # Id of assigned category used in Membership benefits navigation hub
 serviceGroup: activities
+icon: images/icons/hriste.png
 ---
 
 Chceš si zahrát fotbal, volejbal, tenis nebo jiný sport? Využít můžeš sportoviště v areálu kolejí. Podrobnosti najdeš na stránce [Pronájem sportovišť](https://www.suz.cvut.cz/cz/komercni-sluzby/pronajem-sportovist).

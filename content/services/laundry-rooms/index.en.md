@@ -13,6 +13,7 @@ hideSummary: true
 
 # Id of assigned category used in Membership benefits navigation hub
 serviceGroup: activities
+icon: images/icons/pracka.png
 ---
 
 Laundry rooms are in the basements of blocks A, B, C, and F, on the first floor of block E, and on the second floor of block D. Reserve a time using the sheet at reception, where you can also collect the key when your reservation begins.

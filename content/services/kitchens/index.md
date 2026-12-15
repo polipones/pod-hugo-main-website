@@ -12,6 +12,7 @@ hideSummary: true
 
 # Id of assigned category used in Membership benefits navigation hub
 serviceGroup: activities
+icon: images/icons/kuchynka.png
 ---
 
 Pokud si potřebuješ na bloku C, D, E nebo F uvařit, na každém patře najdeš kuchyňku s troubou a varnou deskou.

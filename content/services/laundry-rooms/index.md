@@ -13,6 +13,7 @@ hideSummary: true
 
 # Id of assigned category used in Membership benefits navigation hub
 serviceGroup: activities
+icon: images/icons/pracka.png
 ---
 
 Prádelny najdeš v suterénu bloků A, B, C a F, v prvním patře bloku E a ve druhém patře bloku D. Termín si rezervuj v rezervačním archu na recepci, kde si na začátku rezervace vyzvedneš také klíč.
