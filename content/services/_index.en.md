@@ -7,6 +7,9 @@ slug: benefits
 
 HidePublishDate: true
 
+# Use directory html file for page visuals
+layout: directory
+
 serviceGroups:
     - id: priviledge
       title: ""

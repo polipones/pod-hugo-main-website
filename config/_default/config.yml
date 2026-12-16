@@ -125,9 +125,14 @@ languages:
           weight: 4
           params:
             icon: calendar
+        - name: Jak se přidat
+          weight: 5
+          url: pridat-se
+          params:
+            icon: joinIcon
         - name: Kontakty
           url: kontakty
-          weight: 5
+          weight: 6
           params:
             icon: contact
       footer:
@@ -167,9 +172,14 @@ languages:
           url: events
           params:
             icon: calendar
+        - name: How to join
+          weight: 5
+          url: join-club
+          params:
+            icon: joinIcon
         - name: Contacts
           url: contacts
-          weight: 5
+          weight: 6
           params:
             icon: contact
       footer:
