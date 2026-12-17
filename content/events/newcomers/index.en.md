@@ -12,7 +12,7 @@ hideSummary: true
 
 # Id of assigned category used in Navigation hub
 serviceGroup: active
-icon: images/icons/pipa.png
+icon: images/icons/AkcePrvak.png
 ---
 
 This event introduces new students to life at the Podolí dormitory. Representatives of local organisations present their activities and answer questions. It is also an opportunity to meet other residents.

@@ -12,7 +12,7 @@ hideSummary: true
 
 # Id of assigned category used in Navigation hub
 serviceGroup: active
-icon: images/icons/pipa.png
+icon: images/icons/AkcePrvak.png
 ---
 
 Akce seznamuje nové studenty se životem na koleji Podolí. Zástupci místních organizací představí své aktivity a odpoví na dotazy. Je to také příležitost poznat další obyvatele koleje.

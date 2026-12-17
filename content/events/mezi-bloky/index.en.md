@@ -4,7 +4,7 @@ title: Mezi bloky
 # Has to be in format <parent-site/current-site>, e.g. services/network (notice missing slash at the beginning)
 url: events/mezi-bloky
 # https://en.wikipedia.org/wiki/Clean_URL#Slug
-slug: newcomers
+slug: mezi-bloky
 # Defines sorting of pages in parent list
 weight: 1
 

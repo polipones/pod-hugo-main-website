@@ -12,7 +12,7 @@ hideSummary: true
 
 # Id of assigned category used in Navigation hub
 serviceGroup: active
-icon: images/icons/pipa.png
+icon: images/icons/Halloween.png
 ---
 
 The Halloween party features a costume competition, beer pong, a photo booth, and a lively crowd.

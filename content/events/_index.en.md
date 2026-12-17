@@ -21,7 +21,7 @@ serviceGroups:
     - id: legacy
       title: Legacy events
       level: 2
-
+# Note: Icon for each section is beign determined in each subsection's index.md (index.en.md) file - param "icon" with icon path within RUSTFS storage
 ---
 
 {{<rawhtml>}}

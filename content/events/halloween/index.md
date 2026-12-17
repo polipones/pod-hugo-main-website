@@ -12,7 +12,7 @@ hideSummary: true
 
 # Id of assigned category used in Navigation hub
 serviceGroup: active
-icon: images/icons/pipa.png
+icon: images/icons/Halloween.png
 ---
 
 Soutěž o nejlepší masku, beerpong, fotokoutek a super parta lidí, to všechno najdeš na naší halloweenské párty.
