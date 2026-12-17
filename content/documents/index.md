@@ -162,6 +162,9 @@ Interní předpisy jsou upřesňující dokumenty, které od okamžiku schválen
 
 Na schůzi představenstva dne 19. 11. 2019 předseda oznámil, že klub bude sestavovat rozpočet na celý rok, ne pouze na pololetí. První celoroční rozpočet, určený na rok 2020, představenstvo schválilo 9. 12. 2019. Viz [zápis z 19. 11. 2019](https://s3.podolee.cz/common/legislativa/zapisy/zapis_20191119.pdf).
 
+- Rozpočet 2027
+  - Schválená verze z 15. 12. 2026: [Rozpočet 2027](https://s3.podolee.cz/common/legislativa/rozpocty/rozpocet_2027.pdf)
+  - Online verze: [Google Sheets](https://docs.google.com/spreadsheets/d/1VRHgjqj1BB3CXNE72rb_kYEzBj9-XlMlHqXd2VVQvBc/edit?gid=0#gid=0)
 - Rozpočet 2026
   - Schválená verze z 24. 11. 2026 [Rozpočet 2026](https://s3.podolee.cz/common/legislativa/rozpocty/rozpocet_2026_24_11_2026.pdf)
   - Schválená verze z 26. 1. 2026: [Rozpočet 2026](https://s3.podolee.cz/common/legislativa/rozpocty/rozpocet_2026_26_1_2026.pdf)
@@ -275,6 +278,7 @@ Z každé konané schůze Představenstva klubu Pod-O-Lee je v duchu Stanov klub
 
 ### 2026
 
+- [Zápis 24.11.2026](https://s3.podolee.cz/common/legislativa/zapisy/20261124_zapis.pdf)
 - [Zápis 3.11.2026](https://s3.podolee.cz/common/legislativa/zapisy/20261103_zapis.pdf)
   - [Usnesení přijatá per rollam](https://s3.podolee.cz/common/legislativa/zapisy/usneseni_per_rollam_10_2026.pdf)
 - [Zápis 4.10.2026](https://s3.podolee.cz/common/legislativa/zapisy/20261004_zapis.pdf)
@@ -422,7 +426,7 @@ Z každé konané schůze Představenstva klubu Pod-O-Lee je v duchu Stanov klub
 
 Tato sekce obsahuje usnesení ze schůzí představenstva klubu, ze kterých ještě nebyl schválen zápis.
 
-- [24. 11. 2026](https://s3.podolee.cz/common/legislativa/usneseni/20261124_usneseni.pdf)
+- [15. 12. 2026](https://s3.podolee.cz/common/legislativa/usneseni/20261215_usneseni.pdf)
 
 ## Hlasování per rollam
 
