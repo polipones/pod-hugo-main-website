@@ -23,6 +23,7 @@ serviceGroups:
       level: 2
 # Note: Icon for each section is beign determined in each subsection's index.md (index.en.md) file - param "icon" with icon path within RUSTFS storage
 ---
+Pokud si chceš naše akce přidat do svého kalendáře, importuj [kalendář akcí Pod-O-Lee](https://cloud.pod.cvut.cz/remote.php/dav/public-calendars/666q8eA7DaPq6K6e?export).
 
 {{<rawhtml>}}
 
